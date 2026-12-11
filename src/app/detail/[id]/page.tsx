@@ -1,5 +1,6 @@
 import { ScrollAnimation } from "@/components/scroll-animations";
 import { firms } from "@/lib/data";
+import Image from "next/image";
 
 const ExpDetails = () => {
   return (
@@ -15,7 +16,8 @@ const ExpDetails = () => {
               >
                 <div className={`text-5xl mb-4 ${color} `}>
                   <div className="flex justify-center items-center ">
-                    <img
+                    <Image
+                      alt={"name"}
                       src={companyLogo}
                       className="w-40 h-40 object-contain"
                     />
@@ -31,7 +33,7 @@ const ExpDetails = () => {
                 </ul>
               </ScrollAnimation>
             </section>
-          )
+          ),
         )}
       </section>
     </div>
