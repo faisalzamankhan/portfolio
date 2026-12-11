@@ -154,7 +154,7 @@ export const projects = [
     id: "aiter",
     title: "AI-ITER",
     description: "Developed an AI-powered platform to automate NHS referral workflows, streamlining communication between GPs, specialists, and hospitals.",
-    image:"/images/AITER.png",
+    image:"/images/aiter.png",
     // image: "https://images.unsplash.com/photo-1501504905252-473c47e087f8?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400",
     tags: ["React", "Javascript", "Django", "Tailwind","Auth0","Firebase Notifications"],
     liveUrl: "#",
