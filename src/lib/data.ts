@@ -97,7 +97,7 @@ export const projects = [
     title: "Q100",
     description: "Q-100 is a role-based Learning Management System tailored for the Saudi Arabian education system, enabling efficient national test preparation through personalized dashboards for teachers and students.",
     // image: "https://images.unsplash.com/photo-1504608524841-42fe6f032b4b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400",
-    image: "/images/Q100.png",
+    image: "/images/reelo.png",
     tags: ["React", "AntDesign", "Django"],
     liveUrl: "https://q100-4ca4a.web.app/log-in",
     githubUrl: "#",
