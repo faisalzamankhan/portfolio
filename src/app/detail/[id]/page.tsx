@@ -28,7 +28,9 @@ const ExpDetails = () => {
                 <p className="text-gray-400 text-sm">{description}</p>
                 <ul className="list-disc">
                   {detail?.split(".").map((item, idx) => (
-                    <li id={`detail-${idx}`}>{item}</li>
+                    <li key={idx} id={`detail-${idx}`}>
+                      {item}
+                    </li>
                   ))}
                 </ul>
               </ScrollAnimation>
