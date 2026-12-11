@@ -61,7 +61,7 @@ export function Contact() {
   };
 
   const handleChange = (
-    e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>
+    e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>,
   ) => {
     setFormData((prev) => ({
       ...prev,
@@ -133,7 +133,7 @@ export function Contact() {
                 <div>
                   <div className="text-gray-400 text-sm">Email</div>
                   <div className="text-white font-semibold">
-                    faisal.zaman@example.com
+                    zfaisal863@gmail.com
                   </div>
                 </div>
               </div>
@@ -145,7 +145,7 @@ export function Contact() {
                 <div>
                   <div className="text-gray-400 text-sm">Phone</div>
                   <div className="text-white font-semibold">
-                    +1 (555) 123-4567
+                    +4915565197253{" "}
                   </div>
                 </div>
               </div>
@@ -156,7 +156,9 @@ export function Contact() {
                 </div>
                 <div>
                   <div className="text-gray-400 text-sm">Location</div>
-                  <div className="text-white font-semibold">New York, NY</div>
+                  <div className="text-white font-semibold">
+                    Cottbus, Germany
+                  </div>
                 </div>
               </div>
             </div>

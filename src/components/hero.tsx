@@ -74,6 +74,7 @@ export function Hero() {
                 transition: { duration: 0.2 },
               }}
             >
+              {" "}
               Faisal Zaman
             </motion.span>
           </motion.h1>
