@@ -218,7 +218,7 @@ Developed backend services using Node js and Express js.
      {
       id:"mythod",
     name: "Mythod",
-    companyLogo: "/images/mythod_logos.png",
+    companyLogo: "/images/mythod.png",
     description: "React Developer",
     color: "text-blue-400",
     detail:`

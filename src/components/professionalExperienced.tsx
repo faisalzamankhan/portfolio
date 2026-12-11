@@ -36,7 +36,7 @@ export const ProfessionalExperienced = () => {
             delay={0.6}
             className="text-gray-300 text-xl max-w-2xl mx-auto"
           >
-            I have over 2+year of industrial experience.
+            I have over 3+year of industrial experience.
           </StaggeredText>
         </div>
 
@@ -56,13 +56,15 @@ export const ProfessionalExperienced = () => {
               >
                 <div className={`text-5xl mb-4 ${color}`}>
                   <div className="flex justify-center items-center ">
-                    <Image
-                      src={companyLogo}
-                      alt={"name"}
-                      className="h-auto w-auto object-contain"
-                      width={40}
-                      height={40}
-                    />
+                    <div className="w-10 h-10 ">
+                      <Image
+                        src={companyLogo}
+                        alt={"name"}
+                        className=" w-auto h-auto object-contain"
+                        width={40}
+                        height={40}
+                      />
+                    </div>
                   </div>
                 </div>
                 <h3 className="text-xl font-semibold mb-2">{name}</h3>
