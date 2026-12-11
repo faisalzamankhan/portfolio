@@ -1,9 +1,9 @@
 "use client";
 import { ScrollAnimation } from "./scroll-animations";
-import { firms, skills } from "../lib/data";
+import { firms } from "../lib/data";
 import { AnimatedText, StaggeredText } from "./animated-text";
 import { Button } from "./ui/button";
-import { Github } from "lucide-react";
+import Image from "next/image";
 
 export const ProfessionalExperienced = () => {
   const routeParams = 1;
@@ -56,9 +56,12 @@ export const ProfessionalExperienced = () => {
               >
                 <div className={`text-5xl mb-4 ${color}`}>
                   <div className="flex justify-center items-center ">
-                    <img
+                    <Image
                       src={companyLogo}
-                      className="w-40 h-40 object-contain"
+                      alt={"name"}
+                      className="h-auto w-auto object-contain"
+                      width={40}
+                      height={40}
                     />
                   </div>
                 </div>

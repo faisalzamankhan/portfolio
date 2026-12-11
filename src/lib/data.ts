@@ -1,4 +1,4 @@
-import { image } from "framer-motion/client";
+
 
 export const skills = [
   {

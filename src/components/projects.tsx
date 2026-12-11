@@ -112,7 +112,6 @@ export function Projects() {
               window.open("https://github.com/faisalzaman", "_blank")
             }
           >
-            <Github className="mr-2 h-5 w-5" />
             View All Projects
           </Button>
         </ScrollAnimation>
